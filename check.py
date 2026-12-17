@@ -1,5 +1,6 @@
-"""檢查 extract/answers.jsonl 和 labels/answers.jsonl 的格式與進度。只用標準函式庫。用法：python3 check.py"""
+"""檢查各步驟 answers.jsonl 的格式與進度。只用標準函式庫。用法：python3 check.py"""
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -27,10 +28,32 @@ def errors(v, s, at="answer"):
     return out
 
 
+def ref_errors(stage, ans, user):
+    """plan、pick：題目裡的每個 ref 剛好答一次；pick 的 choice 不超過候選數。"""
+    if stage == "plan":
+        want = dict.fromkeys(re.findall(r"^  \[([dL]\d+(?:i\d+)?)\] ", user, re.M))
+    else:
+        want = {r: len(re.findall(r"^\d+\. ", body, re.M))
+                for r, body in re.findall(r'<item ref="([^"]+)">(.*?)</item>', user, re.S)}
+    got = [x["ref"] for x in ans["items"]]
+    out = [f"缺 {r}" for r in want if r not in got] + [f"多出 {r}" for r in got if r not in want]
+    out += [f"{r} 重複" for r in set(got) if got.count(r) > 1]
+    for x in ans["items"]:
+        if stage == "plan" and x["findable"] != bool(x["names"]):
+            out.append(f"{x['ref']} findable 和 names 不一致")
+        if stage == "pick" and x["ref"] in want and not 0 <= x["choice"] <= want[x["ref"]]:
+            out.append(f"{x['ref']} choice 超出候選編號")
+    return out
+
+
 def main():
-    for stage in ("extract", "labels"):
+    for stage in ("extract", "labels", "plan", "pick"):
         d = ROOT / stage
+        if not (d / "schema.json").exists():
+            continue
         schema = json.loads((d / "schema.json").read_text(encoding="utf-8"))
+        req = d / "requests.jsonl"
+        users = {r["key"]: r["user"] for r in map(json.loads, filter(str.strip, req.read_text(encoding="utf-8").splitlines()))} if req.exists() else {}
         ok, skip, bad = set(), {}, {}
         path = d / "answers.jsonl"
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines() if path.exists() else [], 1):
@@ -50,13 +73,13 @@ def main():
             e = errors(r["answer"], schema)
             if stage == "extract" and not e and r["answer"]["is_itinerary"] and not r["answer"]["days"]:
                 e = ["is_itinerary 是 true，days 卻是空的"]
+            if stage in ("plan", "pick") and not e and key in users:
+                e = ref_errors(stage, r["answer"], users[key])
             if e:
                 bad[key] = e[:3]
             else:
                 ok.add(key)
-        req = d / "requests.jsonl"
-        keys = [json.loads(x)["key"] for x in req.read_text(encoding="utf-8").splitlines() if x.strip()] if req.exists() else []
-        todo = [k for k in keys if k not in ok and k not in skip and k not in bad]
+        todo = [k for k in users if k not in ok and k not in skip and k not in bad]
         print(f"{stage}：合格 {len(ok)}、跳過 {len(skip)}、格式錯 {len(bad)}、待答 {len(todo)}")
         for k, e in bad.items():
             print(f"  格式錯 {k}：{'；'.join(e)}")

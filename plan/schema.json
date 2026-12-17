@@ -1,0 +1,45 @@
+{
+ "type": "object",
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "ref",
+     "findable",
+     "names",
+     "pref",
+     "municipality",
+     "chain"
+    ],
+    "properties": {
+     "ref": {
+      "type": "string"
+     },
+     "findable": {
+      "type": "boolean"
+     },
+     "names": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pref": {
+      "type": "string"
+     },
+     "municipality": {
+      "type": "string"
+     },
+     "chain": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}
