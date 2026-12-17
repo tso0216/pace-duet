@@ -1,26 +1,22 @@
 {
  "type": "object",
  "required": [
-  "items"
+  "loose"
  ],
  "properties": {
-  "items": {
+  "loose": {
    "type": "array",
    "items": {
     "type": "object",
     "required": [
-     "ref",
-     "choice",
-     "reason"
+     "src",
+     "quote"
     ],
     "properties": {
-     "ref": {
+     "src": {
       "type": "string"
      },
-     "choice": {
-      "type": "integer"
-     },
-     "reason": {
+     "quote": {
       "type": "string"
      }
     }

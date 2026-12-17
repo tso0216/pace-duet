@@ -29,11 +29,12 @@ def main():
     sid = hashlib.sha256(system.encode()).hexdigest()[:12]
     answers = {r["key"]: r["answer"] for r in rows("extract/answers.jsonl") if "answer" in r}
     done = {r["key"] for r in rows("labels/answers.jsonl") if "answer" in r}
+    asked = {r["key"] for r in rows("extract/requests.jsonl")}   # 有篩選步驟時，templates 包含沒選上的篇
     out, waiting, no_trip = [], 0, 0
     for t in rows("labels/templates.jsonl"):
         ans = answers.get(t["extract_key"])
         if ans is None:
-            waiting += 1
+            waiting += t["extract_key"] in asked
             continue
         if not ans["is_itinerary"] or not ans["days"]:
             no_trip += 1

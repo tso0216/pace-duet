@@ -46,15 +46,30 @@ def ref_errors(stage, ans, user):
     return out
 
 
+def screen_errors(ans, user):
+    """screen：src 是題目裡、不是原 PO 的回應；quote 是那一則裡連續的一段（不計空白）。"""
+    parts = re.split(r"^\[([cr]\d+)\] ", user, flags=re.M)
+    said = dict(zip(parts[1::2], parts[2::2]))
+    out = []
+    for x in ans["loose"]:
+        if x["src"] not in said:
+            out.append(f"沒有 {x['src']} 這則回應")
+        elif said[x["src"]].startswith("[原PO]"):
+            out.append(f"{x['src']} 是原 PO 的話")
+        elif not x["quote"].strip() or "".join(x["quote"].split()) not in "".join(said[x["src"]].split()):
+            out.append(f"{x['src']} 的 quote 不是原文裡連續的一段")
+    return out
+
+
 def main():
-    for stage in ("extract", "labels", "plan", "pick"):
+    for stage in ("screen", "extract", "labels", "plan", "pick"):
         d = ROOT / stage
         if not (d / "schema.json").exists():
             continue
         schema = json.loads((d / "schema.json").read_text(encoding="utf-8"))
         req = d / "requests.jsonl"
         users = {r["key"]: r["user"] for r in map(json.loads, filter(str.strip, req.read_text(encoding="utf-8").splitlines()))} if req.exists() else {}
-        ok, skip, bad = set(), {}, {}
+        ok, skip, bad = {}, {}, {}
         path = d / "answers.jsonl"
         for n, line in enumerate(path.read_text(encoding="utf-8").splitlines() if path.exists() else [], 1):
             if not line.strip():
@@ -65,7 +80,7 @@ def main():
             except (json.JSONDecodeError, KeyError, TypeError):
                 print(f"{stage} 第 {n} 行不是合法的 {{key, answer}}")
                 continue
-            for x in (ok.discard, lambda k: skip.pop(k, None), lambda k: bad.pop(k, None)):   # 同一題以最後一行為準
+            for x in (lambda k: ok.pop(k, None), lambda k: skip.pop(k, None), lambda k: bad.pop(k, None)):   # 同一題以最後一行為準
                 x(key)
             if "answer" not in r:
                 skip[key] = r.get("skip", "")
@@ -75,12 +90,15 @@ def main():
                 e = ["is_itinerary 是 true，days 卻是空的"]
             if stage in ("plan", "pick") and not e and key in users:
                 e = ref_errors(stage, r["answer"], users[key])
+            if stage == "screen" and not e and key in users:
+                e = screen_errors(r["answer"], users[key])
             if e:
                 bad[key] = e[:3]
             else:
-                ok.add(key)
+                ok[key] = r["answer"]
         todo = [k for k in users if k not in ok and k not in skip and k not in bad]
-        print(f"{stage}：合格 {len(ok)}、跳過 {len(skip)}、格式錯 {len(bad)}、待答 {len(todo)}")
+        print(f"{stage}：合格 {len(ok)}、跳過 {len(skip)}、格式錯 {len(bad)}、待答 {len(todo)}" +
+              (f"；有鬆 {sum(bool(a['loose']) for a in ok.values())} 篇" if stage == "screen" else ""))
         for k, e in bad.items():
             print(f"  格式錯 {k}：{'；'.join(e)}")
 
