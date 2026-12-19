@@ -1,0 +1,154 @@
+{
+ "type": "object",
+ "required": [
+  "times",
+  "places",
+  "pairs"
+ ],
+ "properties": {
+  "times": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "t",
+     "clock",
+     "day",
+     "event"
+    ],
+    "properties": {
+     "t": {
+      "type": "string"
+     },
+     "clock": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "day": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "event": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "enum": [
+       "arrive",
+       "leave",
+       "during",
+       null
+      ]
+     }
+    }
+   }
+  },
+  "places": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "pid",
+     "name",
+     "type",
+     "day"
+    ],
+    "properties": {
+     "pid": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "poi",
+       "area",
+       "meal",
+       "lodging",
+       "transit_hub"
+      ]
+     },
+     "day": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "pairs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "a",
+     "b",
+     "kind",
+     "place",
+     "from",
+     "to",
+     "mode"
+    ],
+    "properties": {
+     "a": {
+      "type": "string"
+     },
+     "b": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "stay",
+       "move",
+       "other"
+      ]
+     },
+     "place": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "from": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "to": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "mode": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "enum": [
+       "walk",
+       "train",
+       "bus",
+       "car",
+       "ship",
+       "ropeway",
+       "plane",
+       "bike",
+       "other",
+       null
+      ]
+     }
+    }
+   }
+  }
+ }
+}

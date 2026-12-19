@@ -61,8 +61,36 @@ def screen_errors(ans, user):
     return out
 
 
+def sample_errors(ans, user):
+    """samples：每個時刻標記剛好一筆；pairs 剛好是同一天相鄰的時刻；地點編號都存在。"""
+    marks = re.findall(r"⟦(t\d+) ", user)
+    got = [t["t"] for t in ans["times"]]
+    out = [f"times 缺 {t}" for t in marks if t not in got] + [f"times 多出 {t}" for t in got if t not in marks]
+    out += [f"times {t} 重複" for t in sorted(set(got)) if got.count(t) > 1]
+    by = {t["t"]: t for t in ans["times"]}
+    for t in ans["times"]:
+        if t["clock"] is None and (t["day"] is not None or t["event"] is not None):
+            out.append(f"{t['t']} clock 是 null，day 和 event 也要是 null")
+        if t["clock"] is not None and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", t["clock"]):
+            out.append(f"{t['t']} clock 要寫成 HH:MM（24 小時制）")
+    line = [t for t in marks if t in by and by[t]["clock"] and by[t]["day"] is not None]
+    want = [(a, b) for a, b in zip(line, line[1:]) if by[a]["day"] == by[b]["day"]]
+    pairs = [(p["a"], p["b"]) for p in ans["pairs"]]
+    out += [f"pairs 缺 {a}-{b}" for a, b in want if (a, b) not in pairs]
+    out += [f"pairs {a}-{b} 不是同一天相鄰的時刻" for a, b in pairs if (a, b) not in want]
+    out += [f"pairs {a}-{b} 重複" for a, b in sorted(set(pairs)) if pairs.count((a, b)) > 1]
+    pids = [p["pid"] for p in ans["places"]]
+    out += [f"places {x} 重複" for x in sorted(set(pids)) if pids.count(x) > 1]
+    for p in ans["pairs"]:
+        need = {"stay": ["place"], "move": ["from", "to"], "other": []}[p["kind"]]
+        out += [f"{p['a']}-{p['b']} 的 {k} 不在 places" for k in need if p[k] not in pids]
+        if p["kind"] == "move" and p["from"] == p["to"]:
+            out.append(f"{p['a']}-{p['b']} 起點和終點相同")
+    return out
+
+
 def main():
-    for stage in ("screen", "extract", "labels", "plan", "pick"):
+    for stage in ("screen", "extract", "labels", "plan", "pick", "samples"):
         d = ROOT / stage
         if not (d / "schema.json").exists():
             continue
@@ -92,13 +120,17 @@ def main():
                 e = ref_errors(stage, r["answer"], users[key])
             if stage == "screen" and not e and key in users:
                 e = screen_errors(r["answer"], users[key])
+            if stage == "samples" and not e and key in users:
+                e = sample_errors(r["answer"], users[key])
             if e:
                 bad[key] = e[:3]
             else:
                 ok[key] = r["answer"]
         todo = [k for k in users if k not in ok and k not in skip and k not in bad]
         print(f"{stage}：合格 {len(ok)}、跳過 {len(skip)}、格式錯 {len(bad)}、待答 {len(todo)}" +
-              (f"；有鬆 {sum(bool(a['loose']) for a in ok.values())} 篇" if stage == "screen" else ""))
+              (f"；有鬆 {sum(bool(a['loose']) for a in ok.values())} 篇" if stage == "screen" else "") +
+              (f"；停留 {sum(p['kind'] == 'stay' for a in ok.values() for p in a['pairs'])} 組、移動 "
+               f"{sum(p['kind'] == 'move' for a in ok.values() for p in a['pairs'])} 組" if stage == "samples" else ""))
         for k, e in bad.items():
             print(f"  格式錯 {k}：{'；'.join(e)}")
 
