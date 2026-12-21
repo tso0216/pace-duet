@@ -134,3 +134,15 @@
 {"key": "1d37345f19dfa5b3", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "お陽様農園名稱相符的唯一一筆"}, {"ref": "d1i2", "choice": 2, "reason": "保美巴士站（交通類、名稱相符）"}]}}
 {"key": "2b25422a2c0bbd76", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "平湯巴士總站本身"}, {"ref": "d1i2", "choice": 1, "reason": "大正池水域本身"}]}}
 {"key": "7d0be6b983c365dd", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d2i2", "choice": 1, "reason": "新宿車站本身"}]}}
+{"key": "77ad6b2a8dac065f", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "美女平車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "室堂車站（室堂轉運站）本身"}]}}
+{"key": "90edc6d06d75fe27", "answer": {"items": [{"ref": "d15i1", "choice": 1, "reason": "神戶機場本體"}, {"ref": "d15i2", "choice": 1, "reason": "關西國際機場本體"}]}}
+{"key": "053dc97097718325", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "新宿高速巴士總站（Busta 新宿）本身"}, {"ref": "d1i2", "choice": 2, "reason": "河口湖車站本身"}]}}
+{"key": "075be12345024ece", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "岡山機場本體"}, {"ref": "d2i2", "choice": 1, "reason": "岡山車站本身"}]}}
+{"key": "18393b0795ad873b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "東京車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "福島車站本身"}]}}
+{"key": "abe6455255e4f0b4", "answer": {"items": [{"ref": "d10i1", "choice": 1, "reason": "東京車站本身"}, {"ref": "d10i2", "choice": 1, "reason": "茨城機場本體"}]}}
+{"key": "03d1d016e3a2ea4d", "answer": {"items": [{"ref": "d1i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}, {"ref": "d1i2", "choice": 1, "reason": "福岡機場本體"}]}}
+{"key": "959095cd313db14c", "answer": {"items": [{"ref": "d6i1", "choice": 1, "reason": "彥根城城跡本體（有面積）"}, {"ref": "d6i2", "choice": 2, "reason": "永旺夢樂城常滑購物中心本身"}]}}
+{"key": "a6432b2f94b97ac3", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "大阪城港（大阪城碼頭）渡船碼頭"}, {"ref": "d1i2", "choice": 1, "reason": "大阪生活今昔館本體"}]}}
+{"key": "07ed9ce7a02560d5", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "唯一候選是寶當棧橋旁同名巴士站，位置即棧橋"}, {"ref": "d1i2", "choice": 1, "reason": "唐津高島島嶼本身"}]}}
+{"key": "69627c3698d5436d", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}, {"ref": "d6i1", "choice": 1, "reason": "日本環球影城主題樂園本體"}]}}
+{"key": "932f862b4de68dd5", "answer": {"items": [{"ref": "d4i1", "choice": 1, "reason": "上野町域本身（有面積）"}, {"ref": "d4i2", "choice": 1, "reason": "成田國際機場本體"}]}}
