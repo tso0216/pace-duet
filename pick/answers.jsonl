@@ -84,3 +84,13 @@
 {"key": "9fd4ee990010a440", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "高松機場本體"}]}}
 {"key": "c6d8c9b756799961", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "淺草車站本身"}]}}
 {"key": "68ed6922bac4eccc", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "人形町車站（都營淺草線，與成田直通）"}]}}
+{"key": "c2163ac199f417c7", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "上高地景點本身（候選無巴士總站）"}, {"ref": "d1i2", "choice": 1, "reason": "平湯巴士總站（transit_hub，平湯溫泉的轉乘點）"}]}}
+{"key": "62bedf1c67c9c78b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "米子車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "鳥取車站本身"}]}}
+{"key": "758d4aa630d1ace1", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "石垣機場本體"}, {"ref": "d2i2", "choice": 1, "reason": "與那國機場本體"}]}}
+{"key": "a715a2a7e24d8690", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "松山觀光港渡輪碼頭（廣島航線發著）"}, {"ref": "d1i2", "choice": 6, "reason": "廣島港宇品旅客碼頭大樓，不挑電車站"}]}}
+{"key": "6c0d0446088a80ab", "answer": {"items": [{"ref": "d1i2", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}, {"ref": "d2i2", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}]}}
+{"key": "bf2d7b3cee8994b7", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "調布飛行場機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "大島機場本體"}]}}
+{"key": "647f56a0fa1b4239", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "仙台車站本身（東口巴士月台在站前）"}, {"ref": "d1i2", "choice": 1, "reason": "藏王溫泉巴士總站本身"}]}}
+{"key": "e90f272d3aa95c94", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "白石車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "宮城藏王狐狸村本體"}]}}
+{"key": "31803cb6bc69231b", "answer": {"items": [{"ref": "d2i1", "choice": 4, "reason": "原文寫歌舞伎町店，挑牛かつもと村歌舞伎町店"}, {"ref": "d2i2", "choice": 4, "reason": "珈琲茶館集新宿店，離同日項目最近"}]}}
+{"key": "016dd84caf7f2cfd", "answer": {"items": [{"ref": "d2i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}, {"ref": "d2i2", "choice": 1, "reason": "釧路機場本體"}]}}
