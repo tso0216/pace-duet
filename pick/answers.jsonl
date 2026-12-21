@@ -170,3 +170,15 @@
 {"key": "2c80c447648dd133", "answer": {"items": [{"ref": "d1i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}, {"ref": "d1i2", "choice": 1, "reason": "釧路機場本體"}]}}
 {"key": "ff018969975af1b9", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "福江港本身"}, {"ref": "d1i2", "choice": 1, "reason": "奈留港本身"}]}}
 {"key": "aa1dc8530e8f9b0c", "answer": {"items": [{"ref": "d1i1", "choice": 0, "reason": "東家有多家分店、原文沒寫分店，全都離當天其他項目 13 公里以上"}, {"ref": "d1i2", "choice": 1, "reason": "雫石車站本身"}]}}
+{"key": "6f908399ad097a2b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "宮崎機場本體"}, {"ref": "d1i2", "choice": 0, "reason": "候選沒有這間旅舍，只有青島車站、島、神社和其他飯店"}]}}
+{"key": "0283cd41f7287a7c", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "新千歲機場本體"}, {"ref": "d1i2", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}]}}
+{"key": "c8a64d33b2093a70", "answer": {"items": [{"ref": "d3i1", "choice": 1, "reason": "高知車站本身"}, {"ref": "d3i2", "choice": 3, "reason": "德島站前巴士站（原文是站前）"}, {"ref": "d3i3", "choice": 1, "reason": "南內町演舞場名稱相符"}]}}
+{"key": "7ef71e1c96294c06", "answer": {"items": [{"ref": "d5i1", "choice": 1, "reason": "城崎溫泉車站本身"}, {"ref": "d5i2", "choice": 1, "reason": "JR 豐岡車站本身"}, {"ref": "d5i3", "choice": 2, "reason": "天橋立車站本身"}]}}
+{"key": "321af300c6390205", "answer": {"items": [{"ref": "d3i1", "choice": 1, "reason": "富士山吉田口八合目白雲莊山屋本身"}, {"ref": "d3i2", "choice": 2, "reason": "富士山山體本身（候選沒有山頂點）"}, {"ref": "d3i3", "choice": 1, "reason": "五合目地名（富士山吉田口／昴線五合目一帶）"}]}}
+{"key": "48f7b276fe6d3931", "answer": {"items": [{"ref": "d3i1", "choice": 1, "reason": "伊東車站本身"}, {"ref": "d3i2", "choice": 1, "reason": "河津車站本身"}, {"ref": "d3i3", "choice": 1, "reason": "東京車站本身"}]}}
+{"key": "b87dfda7f10cea81", "answer": {"items": [{"ref": "d2i1", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}, {"ref": "d2i2", "choice": 1, "reason": "東京迪士尼樂園主題樂園本體"}, {"ref": "d2i3", "choice": 2, "reason": "原文只寫上野的飯店，照 area 規則挑上野町域"}]}}
+{"key": "96fedf240bd68f36", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "成田國際機場本體，不挑航廈"}, {"ref": "d1i2", "choice": 1, "reason": "成田國際機場本體，不挑航廈"}, {"ref": "d1i3", "choice": 2, "reason": "相鐵 Fresa Inn 東京東陽町站前，分店相符"}]}}
+{"key": "b0e56534b7bb8f66", "answer": {"items": [{"ref": "d4i1", "choice": 1, "reason": "弘前車站本身"}, {"ref": "d4i2", "choice": 1, "reason": "五所川原車站本身"}, {"ref": "d4i3", "choice": 1, "reason": "金木車站本身"}]}}
+{"key": "8f719bde32d719a4", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "茨城機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "東京車站本身"}, {"ref": "d1i3", "choice": 1, "reason": "池袋車站本身"}]}}
+{"key": "285a8fdc936bda2e", "answer": {"items": [{"ref": "d3i1", "choice": 1, "reason": "新大阪車站本身"}, {"ref": "d3i2", "choice": 1, "reason": "姬路車站本身"}, {"ref": "d3i3", "choice": 1, "reason": "竹田車站本身"}]}}
+{"key": "eb81c5d52b896721", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "KIX 即關西國際機場本體"}, {"ref": "d2i1", "choice": 1, "reason": "新大阪車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "金澤車站本身"}]}}
