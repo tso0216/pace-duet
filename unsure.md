@@ -13,3 +13,4 @@
 - a82a4509b072e79a d1i5 「火頭山」→ 山頭火（plan 猜的倒寫），同日在旭川且候選有山頭火旭川本店（0.3km）→ 挑本店
 - 548542d152dd776b d1i1 「屋島」JR 屋島站或琴電屋島站兩可 → 挑名稱完全相同的 JR 屋島
 - 9843fe45b5aebc1f d1i3 「DFS OTS」→ 挑 DFS 沖繩 T Galleria（OTS 租車櫃台所在）
+- 91599b977c783683 d3i1 「合掌村」有一筆同名 attraction 與白川郷 attraction 並列 → 挑白川郷
