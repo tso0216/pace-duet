@@ -122,3 +122,15 @@
 {"key": "4c2ee9fe8e43f4ca", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "宇野車站本身"}]}}
 {"key": "1ec2d81d1959901a", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "那霸機場本體"}, {"ref": "d1i2", "choice": 3, "reason": "ORIX 那覇空港店，與原文那霸機場門市相符（會員店不是一般門市）"}]}}
 {"key": "ef86b8cc9970bca6", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "東銀座車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "成田國際機場本體，不挑航廈"}]}}
+{"key": "f32e90873a441f2b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "加太港的友ヶ島汽船售票處（搭船處）"}, {"ref": "d1i2", "choice": 0, "reason": "候選沒有野奈浦棧橋本身，只有整座島、燈台、營地等"}]}}
+{"key": "b3be73b7d8a3f86c", "answer": {"items": [{"ref": "d2i3", "choice": 1, "reason": "名古屋車站（JR 巴士乘車處在站前）"}, {"ref": "d2i4", "choice": 1, "reason": "金澤車站本身"}]}}
+{"key": "40a7e595c0ec5823", "answer": {"items": [{"ref": "d4i1", "choice": 1, "reason": "京成上野車站本身"}, {"ref": "d4i2", "choice": 1, "reason": "成田國際機場本體，不挑航廈"}]}}
+{"key": "07a3a0608c137e5d", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "高山濃飛巴士中心本身"}, {"ref": "d1i2", "choice": 1, "reason": "新穗高纜車山麓站（新穂高温泉駅）"}]}}
+{"key": "a7ace01ffb9d012f", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "北見巴士總站本身（有面積）"}]}}
+{"key": "7aa47a2784cec0f8", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "九重森林公園滑雪場本體"}, {"ref": "d1i2", "choice": 1, "reason": "筋湯溫泉名水之宿寶珠屋，名稱相符"}]}}
+{"key": "331582522fe29c21", "answer": {"items": [{"ref": "d3i1", "choice": 2, "reason": "名鐵神宮前車站本身"}, {"ref": "d3i2", "choice": 1, "reason": "中部國際空港車站本身（原文是車站）"}]}}
+{"key": "3ed2da33ad66bfae", "answer": {"items": [{"ref": "d4i1", "choice": 1, "reason": "岡山車站（西口巴士站在站前）"}, {"ref": "d4i2", "choice": 1, "reason": "岡山機場本體"}]}}
+{"key": "02eb982f98d99d47", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "原文只寫高山（area），候選沒有高山市區域，挑高山車站"}, {"ref": "d1i2", "choice": 1, "reason": "白川鄉（荻町合掌聚落）景點本體"}]}}
+{"key": "1d37345f19dfa5b3", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "お陽様農園名稱相符的唯一一筆"}, {"ref": "d1i2", "choice": 2, "reason": "保美巴士站（交通類、名稱相符）"}]}}
+{"key": "2b25422a2c0bbd76", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "平湯巴士總站本身"}, {"ref": "d1i2", "choice": 1, "reason": "大正池水域本身"}]}}
+{"key": "7d0be6b983c365dd", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d2i2", "choice": 1, "reason": "新宿車站本身"}]}}
