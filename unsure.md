@@ -18,3 +18,4 @@
 - 3227aecc6890b7cd d5i1 「Skyliner 上車站」京成上野或日暮里兩可 → 0
 - 0369e03742bb6f43 d1i2 「wisteria Ocean Nakijin」只見本部町 Wisteria Condominium Resort → 0
 - cdd3f2ac5f91154a d5i5 「中村藤吉」未寫分店，同日在奈良/大津，最近分店也在 8km 外 → 0（宇治本店 14.7km）
+- 巴士站型 transit_hub 但候選只有同名景點、沒有站牌（三亂之流、萱野高原、石之戶、銚子大瀑布）→ 一律 0，照「不選景點」處理
