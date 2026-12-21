@@ -146,3 +146,15 @@
 {"key": "07ed9ce7a02560d5", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "唯一候選是寶當棧橋旁同名巴士站，位置即棧橋"}, {"ref": "d1i2", "choice": 1, "reason": "唐津高島島嶼本身"}]}}
 {"key": "69627c3698d5436d", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}, {"ref": "d6i1", "choice": 1, "reason": "日本環球影城主題樂園本體"}]}}
 {"key": "932f862b4de68dd5", "answer": {"items": [{"ref": "d4i1", "choice": 1, "reason": "上野町域本身（有面積）"}, {"ref": "d4i2", "choice": 1, "reason": "成田國際機場本體"}]}}
+{"key": "d49c7327ee88cb21", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "熊本車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "三角車站本身"}]}}
+{"key": "aaa7db05bd792d51", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "名古屋車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "富田浜車站本身"}]}}
+{"key": "f8c9cbf0d5b70941", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "名古屋車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "中部國際機場本體"}]}}
+{"key": "01e2d0ccc7faaadd", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "原文只寫淺草的旅館，照 area 規則挑淺草地區"}, {"ref": "d1i2", "choice": 1, "reason": "東京迪士尼樂園主題樂園本體"}]}}
+{"key": "01f57abe5a409e9c", "answer": {"items": [{"ref": "d2i1", "choice": 12, "reason": "原文只寫下田的旅館，照 area 規則挑下田市"}, {"ref": "d2i2", "choice": 1, "reason": "河津車站本身"}]}}
+{"key": "fa6ee782f1bd39ea", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "尾道車站本身"}]}}
+{"key": "37c5ca925b12c137", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "Liber Hotel（リーベルホテル）在環球影城旁"}, {"ref": "d1i2", "choice": 1, "reason": "日本環球影城主題樂園本體"}]}}
+{"key": "b2652b79752fb229", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "名鐵犬山車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "博物館明治村本體"}]}}
+{"key": "bbdd13fdd1bfb2d3", "answer": {"items": [{"ref": "d3i1", "choice": 1, "reason": "第一只見川橋梁本身"}, {"ref": "d4i1", "choice": 1, "reason": "第四只見川橋梁本身"}]}}
+{"key": "79b107295673b1a3", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "大石田車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "銀山溫泉瀧見館"}]}}
+{"key": "dc7c11dbf1efcd8e", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "下吉田車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "日川時計店名稱相符"}]}}
+{"key": "b07d2b39bfbf5a58", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "農マル園芸あかいわ農園（赤磐）"}]}}
