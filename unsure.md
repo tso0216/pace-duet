@@ -47,3 +47,4 @@
 - eb70cc31fb20e1bf d5i2 機場：看不出哪個 → false。
 - 1c436377535e06a6：只有 Bic Camera、MYSTAYS，看不出城市 → false。
 - ee39ce4e67a75fdd d2i2 ガストホフ舞：不知在哪，縣不填。
+- 3029f3f6dcdd50e0 d1i7 天滿宮：四萬十川沿岸哪一間不確定；d1i3 單車租借點照原文給。
