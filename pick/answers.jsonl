@@ -94,3 +94,19 @@
 {"key": "e90f272d3aa95c94", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "白石車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "宮城藏王狐狸村本體"}]}}
 {"key": "31803cb6bc69231b", "answer": {"items": [{"ref": "d2i1", "choice": 4, "reason": "原文寫歌舞伎町店，挑牛かつもと村歌舞伎町店"}, {"ref": "d2i2", "choice": 4, "reason": "珈琲茶館集新宿店，離同日項目最近"}]}}
 {"key": "016dd84caf7f2cfd", "answer": {"items": [{"ref": "d2i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}, {"ref": "d2i2", "choice": 1, "reason": "釧路機場本體"}]}}
+{"key": "ed4f5f4c09a7ccb2", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "仙台車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "北上車站本身"}]}}
+{"key": "e35d9d2a4b844876", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "仙台車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "古川車站本身（大崎市）"}]}}
+{"key": "3927b7534166c48e", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "直江津車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "直江津D51鐵路公園，名稱相符且在車站旁"}]}}
+{"key": "0fa5c99afacef179", "answer": {"items": [{"ref": "d1i1", "choice": 0, "reason": "龍貓公車是吉卜力公園內的設施，不是車站，候選只有整座公園"}, {"ref": "d1i2", "choice": 1, "reason": "吉卜力公園どんどこ森區域本身"}]}}
+{"key": "c72f291fa486f207", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "原文只寫松江（area），候選沒有地區，挑松江車站"}, {"ref": "d1i2", "choice": 1, "reason": "備中高梁車站本身"}]}}
+{"key": "79c69f17e0907bac", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "八幡車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "博多車站本身"}]}}
+{"key": "b39e0626fc5c7f07", "answer": {"items": [{"ref": "d1i1", "choice": 3, "reason": "高松車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "JR 松山車站本身"}]}}
+{"key": "98bf47b789556d44", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}, {"ref": "d5i1", "choice": 1, "reason": "飯店名完全相同"}]}}
+{"key": "e374c1133e1e3b6c", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "同日為桃園機場，成田指成田國際機場本體"}, {"ref": "d2i1", "choice": 1, "reason": "同日為桃園機場，成田指成田國際機場本體"}]}}
+{"key": "6f0c4b086d35c2d9", "answer": {"items": [{"ref": "d3i1", "choice": 2, "reason": "東京駅八重洲南口巴士站本身"}, {"ref": "d4i1", "choice": 1, "reason": "成田國際機場本體"}]}}
+{"key": "47fee76f0aec5381", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "橋之科學館本體"}, {"ref": "d1i2", "choice": 1, "reason": "淡路夢舞台景點本體"}]}}
+{"key": "1e15140a26a7ae09", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "日本環球影城主題樂園本體"}, {"ref": "d2i1", "choice": 1, "reason": "日本環球影城主題樂園本體"}]}}
+{"key": "c55a0c771f6de78e", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "富士山車站本身（富士急）"}, {"ref": "d1i2", "choice": 1, "reason": "富士宮車站本身"}]}}
+{"key": "63034a4a0766ae0b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "新宿車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "箱根湯本車站本身"}]}}
+{"key": "b3d1cc51dd497728", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "關西國際機場本體"}, {"ref": "d1i2", "choice": 3, "reason": "大阪灣塔飯店即アートホテル大阪ベイタワー"}]}}
+{"key": "11373c1ad2b46a81", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "東京迪士尼樂園主題樂園本體"}, {"ref": "d2i1", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}]}}
