@@ -110,3 +110,15 @@
 {"key": "63034a4a0766ae0b", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "新宿車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "箱根湯本車站本身"}]}}
 {"key": "b3d1cc51dd497728", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "關西國際機場本體"}, {"ref": "d1i2", "choice": 3, "reason": "大阪灣塔飯店即アートホテル大阪ベイタワー"}]}}
 {"key": "11373c1ad2b46a81", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "東京迪士尼樂園主題樂園本體"}, {"ref": "d2i1", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}]}}
+{"key": "c11cdc08115b9232", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "Dormy Inn 金沢本身"}, {"ref": "d1i2", "choice": 1, "reason": "寺町寺院群所在的寺町地區"}]}}
+{"key": "351cb61588ed6fd6", "answer": {"items": [{"ref": "d1i1", "choice": 0, "reason": "原文為東橫INN野田分店，候選只有未標分店的東橫和其他分店，野田那筆是 WiFi 租借不是飯店"}, {"ref": "d1i2", "choice": 1, "reason": "伏見稻荷大社本體（有面積）"}]}}
+{"key": "ac7a86a31cc82ca8", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "電鐵富山車站本身"}, {"ref": "d1i2", "choice": 2, "reason": "立山車站本身"}]}}
+{"key": "7a794f5328681a31", "answer": {"items": [{"ref": "d6i1", "choice": 1, "reason": "新大阪車站本身"}, {"ref": "d6i2", "choice": 1, "reason": "關西國際機場本體"}]}}
+{"key": "b0242b60c7fceed4", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "東京駅八重洲南口巴士站本身"}, {"ref": "d1i2", "choice": 1, "reason": "茨城機場本體"}]}}
+{"key": "9710a9ddad43f2ea", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "JR 下關車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "博多車站本身"}]}}
+{"key": "b00046dae9a61005", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "淺草地區本身（suburb，有面積）"}, {"ref": "d2i2", "choice": 1, "reason": "台場地區本身（有面積）"}]}}
+{"key": "58e7612c0a1c23b5", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "網走車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "摩周車站本身"}]}}
+{"key": "efd21e2e71851863", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "關西國際機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "京都車站本身"}]}}
+{"key": "4c2ee9fe8e43f4ca", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "宇野車站本身"}]}}
+{"key": "1ec2d81d1959901a", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "那霸機場本體"}, {"ref": "d1i2", "choice": 3, "reason": "ORIX 那覇空港店，與原文那霸機場門市相符（會員店不是一般門市）"}]}}
+{"key": "ef86b8cc9970bca6", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "東銀座車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "成田國際機場本體，不挑航廈"}]}}
