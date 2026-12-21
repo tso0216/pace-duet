@@ -16,3 +16,4 @@
 - 91599b977c783683 d3i1 「合掌村」有一筆同名 attraction 與白川郷 attraction 並列 → 挑白川郷
 - aa110988de759a71 d2i1 「mouriya」神戶多家分店、同日其他項目都在大阪南部 33km 外 → 0；d2i3 Trial 挑最近的二色浜店（5.4km，略超 5km）
 - 3227aecc6890b7cd d5i1 「Skyliner 上車站」京成上野或日暮里兩可 → 0
+- 0369e03742bb6f43 d1i2 「wisteria Ocean Nakijin」只見本部町 Wisteria Condominium Resort → 0
