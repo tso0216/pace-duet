@@ -45,3 +45,5 @@
 - 7fc1e1a17082d497：Outlet、國內線機場、DFS OTS 只有這三項，推是沖繩（あしびなー、那霸機場國內線、T Galleria），不確定。
 - 646defacb6753c3b：香草航空在成田，第幾航廈不確定，給 T2。
 - eb70cc31fb20e1bf d5i2 機場：看不出哪個 → false。
+- 1c436377535e06a6：只有 Bic Camera、MYSTAYS，看不出城市 → false。
+- ee39ce4e67a75fdd d2i2 ガストホフ舞：不知在哪，縣不填。
