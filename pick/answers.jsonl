@@ -74,3 +74,13 @@
 {"key": "7abfa2edd211142f", "answer": {"items": [{"ref": "d2i1", "choice": 0, "reason": "候選沒有石垣港本身或離島碼頭，只有道路、郵輪碼頭與看不出用途的大樓"}]}}
 {"key": "5691bb62f568b323", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "成田國際機場本體"}]}}
 {"key": "578d3dfd5cbe239b", "answer": {"items": [{"ref": "d1i1", "choice": 0, "reason": "近藤酒店無任何地區線索，四筆分散各縣無法判斷"}]}}
+{"key": "245bc3285d6702db", "answer": {"items": [{"ref": "d10i1", "choice": 1, "reason": "店名完全相同的唯一一筆（尼崎）"}]}}
+{"key": "e2059099e4d650c6", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "吉卜力公園本體"}]}}
+{"key": "d3cac19e52a1d48d", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "2025 大阪萬博會場在夢洲，挑夢洲島本身"}]}}
+{"key": "7af5efb271c735c2", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "新千歲機場本體"}]}}
+{"key": "b5a74a1c4914c072", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "仙台機場本體"}]}}
+{"key": "6f8ba728c3042cbb", "answer": {"items": [{"ref": "d1i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}]}}
+{"key": "c4c5b46ad299031f", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "舞濱車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "東京迪士尼海洋主題樂園本體"}]}}
+{"key": "9fd4ee990010a440", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "東京國際空港（羽田）機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "高松機場本體"}]}}
+{"key": "c6d8c9b756799961", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "淺草車站本身"}]}}
+{"key": "68ed6922bac4eccc", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "成田國際機場本體"}, {"ref": "d1i2", "choice": 1, "reason": "人形町車站（都營淺草線，與成田直通）"}]}}
