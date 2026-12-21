@@ -158,3 +158,15 @@
 {"key": "79b107295673b1a3", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "大石田車站本身"}, {"ref": "d2i2", "choice": 1, "reason": "銀山溫泉瀧見館"}]}}
 {"key": "dc7c11dbf1efcd8e", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "下吉田車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "日川時計店名稱相符"}]}}
 {"key": "b07d2b39bfbf5a58", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "農マル園芸あかいわ農園（赤磐）"}]}}
+{"key": "92e2c6400f36f770", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "三井花園飯店京都河原町淨教寺，分店名相符"}, {"ref": "d1i2", "choice": 1, "reason": "京都車站本身"}]}}
+{"key": "4ab674183da2baf4", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "小松機場本體（唯一的機場那筆）"}, {"ref": "d1i2", "choice": 1, "reason": "小松車站本身"}]}}
+{"key": "42e5318e83ac3717", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "關西國際機場本體"}, {"ref": "d4i1", "choice": 1, "reason": "關西國際機場本體"}]}}
+{"key": "d0736f070b5b08a1", "answer": {"items": [{"ref": "d2i1", "choice": 1, "reason": "成田 Art Hotel（アートホテル成田）"}, {"ref": "d2i2", "choice": 2, "reason": "原文寫川豐本店，挑成田的川豊本店"}]}}
+{"key": "dcf9d90c8f82b8e4", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "JR 岡山車站本身"}, {"ref": "d1i2", "choice": 1, "reason": "津山車站本身"}]}}
+{"key": "8bc5ac04c462eded", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "環球城車站本身"}, {"ref": "d1i3", "choice": 1, "reason": "日本環球影城主題樂園本體"}]}}
+{"key": "1db923d03fdba599", "answer": {"items": [{"ref": "d1i2", "choice": 1, "reason": "福岡機場本體"}, {"ref": "d5i1", "choice": 1, "reason": "福岡機場本體"}]}}
+{"key": "ac24a06fe30d5c89", "answer": {"items": [{"ref": "d1i1", "choice": 2, "reason": "青森市營巴士新町一丁目站牌本身"}, {"ref": "d1i2", "choice": 1, "reason": "青森機場本體"}]}}
+{"key": "1a91f9d989b42307", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "宇久平港名稱相符的唯一一筆"}, {"ref": "d1i2", "choice": 1, "reason": "小值賀港渡輪碼頭本身"}]}}
+{"key": "2c80c447648dd133", "answer": {"items": [{"ref": "d1i1", "choice": 3, "reason": "機場挑本體（東京國際空港 airport），不挑航廈車站"}, {"ref": "d1i2", "choice": 1, "reason": "釧路機場本體"}]}}
+{"key": "ff018969975af1b9", "answer": {"items": [{"ref": "d1i1", "choice": 1, "reason": "福江港本身"}, {"ref": "d1i2", "choice": 1, "reason": "奈留港本身"}]}}
+{"key": "aa1dc8530e8f9b0c", "answer": {"items": [{"ref": "d1i1", "choice": 0, "reason": "東家有多家分店、原文沒寫分店，全都離當天其他項目 13 公里以上"}, {"ref": "d1i2", "choice": 1, "reason": "雫石車站本身"}]}}
